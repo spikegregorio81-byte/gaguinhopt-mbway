@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doar por MB WAY — GaguinhOpT</title>
+
+<style>
+body {
+    background: #4b2aad;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    max-width: 400px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+}
+.qr {
+    width: 220px;
+    margin: 15px auto;
+}
+button {
+    background: #ffcc00;
+    color: black;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+button:hover {
+    background: #ffdb4d;
+}
+.small {
+    opacity: 0.8;
+    margin-top: 15px;
+    font-size: 14px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>💜 Doações por MB WAY</h2>
+    <p>Envia qualquer valor para o número:</p>
+    <h1 id="num">937 987 231</h1>
+
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhAQMAAABN8jgkAAAAA1BMVEUAAACnej3aAAAASElEQVR4Xu3OIQ0AIAxEQYN/S6cMEfNO2YtLIT58V38DSHLVQQAAwPmQqKmqKmqKmqKmqKmqKmqKmqKmqKmqKmqKmwKHeQE8cgCgrWl9GAAAAABJRU5ErkJggg==" class="qr">
+
+    <button onclick="copyNum()">📋 Copiar Número</button>
+
+    <p class="small">Obrigado pelo apoio! — GaguinhOpT 💜</p>
+</div>
+
+<script>
+function copyNum() {
+    const num = "937987231";
+    navigator.clipboard.writeText(num);
+    alert("Número MB WAY copiado!");
+}
+</script>
+
+</body>
+</html>
